@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعۃ المصطفیٰ بنات الرضویہ</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f6f9;
+            transition: 0.3s;
+        }
+
+        header {
+            background: linear-gradient(45deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #111;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 8px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: #2c5364;
+            color: white;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Urdu Mode */
+        .urdu-mode {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            direction: rtl;
+            text-align: right;
+            line-height: 2.2;
+        }
+
+        #langToggle {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="langToggle" onclick="toggleLanguage()">اردو</button>
+
+    <header>
+        <h1 id="title">Jamia Tul Mustafa Banat ur Razvia</h1>
+        <p>Shahamat Ganj, Bareilly Sharif</p>
+        <p>Director: Mufti Muhammad Rizwan Danish Al-Qadri</p>
+        <p>Principal: Haram Noori Barelvi</p>
+        <p>
+            📞 <a href="tel:+919639410786" style="color:white;">
+                +91 9639410786
+            </a>
+        </p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#hostel">Hostel</a>
+        <a href="#online">Online Academy</a>
+        <a href="#admission">Admission</a>
+        <a href="#donation">Donation</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <div class="card">
+            <h2 id="aboutTitle">About Jamia</h2>
+            <p id="aboutText">Traditional Islamic education with modern facilities for girls.</p>
+            <p>For admission call:
+                <a href="tel:+919639410786">
+                    +91 9639410786
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section id="hostel">
+        <div class="card">
+            <h2 id="hostelTitle">Hostel Facilities</h2>
+            <ul>
+                <li>Islamic Environment</li>
+                <li>Parda System</li>
+                <li>Female Supervision</li>
+                <li>CCTV Security</li>
+                <li>Nutritious Food</li>
+                <li>RO Water</li>
+            </ul>
+            <p>Hostel Inquiry:
+                <a href="tel:+919639410786">
+                    +91 9639410786
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section id="online">
+        <div class="card">
+            <h2 id="onlineTitle">Iqra Noor-e-Wahi Online Academy</h2>
+            <ul>
+                <li>Dars-e-Nizami</li>
+                <li>Tajweed Course</li>
+                <li>Qirat Course</li>
+                <li>Aqaid Course</li>
+                <li>Kids Islamic Course</li>
+            </ul>
+            <p>Online Admission WhatsApp:
+                <a href="https://wa.me/919639410786" target="_blank">
+                    +91 9639410786
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section id="admission">
+        <div class="card">
+            <h2 id="admissionTitle">Admission Form</h2>
+            <form>
+                <input type="text" placeholder="Full Name" required><br><br>
+                <input type="number" placeholder="Age" required><br><br>
+                <select>
+                    <option>Day Scholar</option>
+                    <option>Hostel Student</option>
+                    <option>Online Student</option>
+                </select><br><br>
+                <input type="tel" value="+91 9639410786"><br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="donation">
+        <div class="card">
+            <h2 id="donationTitle">Donation / Sadqa</h2>
+            <p>Support Jamia Activities</p>
+            <p>For donation confirmation call:</p>
+            <p>
+                <a href="tel:+919639410786">
+                    +91 9639410786
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="card">
+            <h2 id="contactTitle">Contact Us</h2>
+            <p>Call Us:</p>
+            <p>
+                <a href="tel:+919639410786">
+                    +91 9639410786
+                </a>
+            </p>
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/919639410786" target="_blank">
+                    +91 9639410786
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Jamia Tul Mustafa Banat ur Razvia | All Rights Reserved<br>
+        Contact: +91 9639410786
+    </footer>
+
+    <script>
+        let currentLang = "en";
+
+        const translations = {
+            en: {
+                title: "Jamia Tul Mustafa Banat ur Razvia",
+                about: "Traditional Islamic education with modern facilities for girls.",
+                hostel: "Hostel Facilities",
+                online: "Iqra Noor-e-Wahi Online Academy",
+                admission: "Admission Form",
+                donation: "Donation / Sadqa",
+                contact: "Contact Us"
+            },
+            ur: {
+                title: "جامعۃ المصطفیٰ بنات الرضویہ",
+                about: "لڑکیوں کے لیے جدید سہولیات کے ساتھ روایتی دینی تعلیم",
+                hostel: "ہاسٹل سہولیات",
+                online: "اقراء نورِ وحی آن لائن اکیڈمی",
+                admission: "داخلہ فارم",
+                donation: "عطیات و صدقہ",
+                contact: "رابطہ کریں"
+            }
+        };
+
+        function toggleLanguage() {
+            if (currentLang === "en") {
+                currentLang = "ur";
+                document.body.classList.add("urdu-mode");
+                document.getElementById("title").innerText = translations.ur.title;
+                document.getElementById("aboutText").innerText = translations.ur.about;
+                document.getElementById("hostelTitle").innerText = translations.ur.hostel;
+                document.getElementById("onlineTitle").innerText = translations.ur.online;
+                document.getElementById("admissionTitle").innerText = translations.ur.admission;
+                document.getElementById("donationTitle").innerText = translations.ur.donation;
+                document.getElementById("contactTitle").innerText = translations.ur.contact;
+                document.getElementById("langToggle").innerText = "English";
+            } else {
+                currentLang = "en";
+                document.body.classList.remove("urdu-mode");
+                document.getElementById("title").innerText = translations.en.title;
+                document.getElementById("aboutText").innerText = translations.en.about;
+                document.getElementById("hostelTitle").innerText = translations.en.hostel;
+                document.getElementById("onlineTitle").innerText = translations.en.online;
+                document.getElementById("admissionTitle").innerText = translations.en.admission;
+                document.getElementById("donationTitle").innerText = translations.en.donation;
+                document.getElementById("contactTitle").innerText = translations.en.contact;
+                document.getElementById("langToggle").innerText = "اردو";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
